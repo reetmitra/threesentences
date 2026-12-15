@@ -1,6 +1,6 @@
 # Three Sentences: App Store launch checklist
 
-Last updated 2026-11-21. "Owner" means it needs your Apple, Supabase or Anthropic login, or your decision.
+Last updated 2026-12-15. See `launch-plan.md` for gates and timeline and `instagram/` for the social kit. "Owner" means it needs your Apple, Supabase or Anthropic login, or your decision.
 
 | # | Item | Who | Status |
 |---|------|-----|--------|
